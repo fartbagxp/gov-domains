@@ -2,6 +2,39 @@
   {
     "issuer_ca_id": 247119,
     "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
+    "common_name": "app2-elb.test1.healthcare.gov",
+    "name_value": "app2-elb.test1.healthcare.gov",
+    "id": 29969981788,
+    "not_before": "2026-10-18T00:00:00",
+    "not_after": "2027-05-03T23:59:59",
+    "serial_number": "0bdc09ded20fe1a57c8ed8e4c7202e76",
+    "result_count": 2
+  },
+  {
+    "issuer_ca_id": 247119,
+    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
+    "common_name": "app2-elb.test5.healthcare.gov",
+    "name_value": "app2-elb.test5.healthcare.gov",
+    "id": 29973693308,
+    "not_before": "2026-10-18T00:00:00",
+    "not_after": "2027-05-03T23:59:59",
+    "serial_number": "024c760da358ef03ee37cd1cbf6b152e",
+    "result_count": 2
+  },
+  {
+    "issuer_ca_id": 432476,
+    "issuer_name": "C=US, O=Let's Encrypt, CN=YR1",
+    "common_name": "monitor.healthcare.gov",
+    "name_value": "monitor.healthcare.gov",
+    "id": 29959479379,
+    "not_before": "2026-10-08T11:22:06",
+    "not_after": "2027-01-06T11:22:05",
+    "serial_number": "05cad37507ed69448e202cfc00518579f98e",
+    "result_count": 2
+  },
+  {
+    "issuer_ca_id": 247119,
+    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
     "common_name": "sls-elb.dev.healthcare.gov",
     "name_value": "sls-elb.dev.healthcare.gov",
     "id": 29835626510,
@@ -30,6 +63,17 @@
     "not_before": "2026-10-06T00:00:00",
     "not_after": "2027-04-21T23:59:59",
     "serial_number": "051de1e538b331524f28a8eb68470f7d",
+    "result_count": 2
+  },
+  {
+    "issuer_ca_id": 246719,
+    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
+    "common_name": "api.finder.test.healthcare.gov",
+    "name_value": "api.finder.test.healthcare.gov",
+    "id": 30005079173,
+    "not_before": "2026-10-05T00:00:00",
+    "not_after": "2027-04-20T23:59:59",
+    "serial_number": "0cd17cae04b2875116579f5cbc0ac563",
     "result_count": 2
   },
   {
@@ -1896,7 +1940,7 @@
     "issuer_name": "C=US, O=DigiCert Inc, OU=www.digicert.com, CN=GeoTrust TLS RSA CA G1",
     "common_name": "www2.healthcare.gov",
     "name_value": "address.api.healthcare.gov\ndashboard.healthcare.gov\ndsrs.api.healthcare.gov\nedit.healthcare.gov\nfdai.healthcare.gov\nmcr.api.healthcare.gov\nses.api.healthcare.gov\nwww2.healthcare.gov",
-    "id": 27787938485,
+    "id": 28645354094,
     "not_before": "2026-07-08T00:00:00",
     "not_after": "2027-01-22T23:59:59",
     "serial_number": "0c567930ad972b7ba50f32b0f6c47e22",
@@ -1907,7 +1951,7 @@
     "issuer_name": "C=US, O=DigiCert Inc, OU=www.digicert.com, CN=GeoTrust TLS RSA CA G1",
     "common_name": "www2.healthcare.gov",
     "name_value": "address.api.healthcare.gov\ndashboard.healthcare.gov\ndsrs.api.healthcare.gov\nedit.healthcare.gov\nfdai.healthcare.gov\nmcr.api.healthcare.gov\nses.api.healthcare.gov\nwww2.healthcare.gov",
-    "id": 28645354094,
+    "id": 27787938485,
     "not_before": "2026-07-08T00:00:00",
     "not_after": "2027-01-22T23:59:59",
     "serial_number": "0c567930ad972b7ba50f32b0f6c47e22",
@@ -1940,7 +1984,7 @@
     "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G3 TLS ECC SHA384 2020 CA1",
     "common_name": "test4.healthcare.gov",
     "name_value": "dev1.fdai.healthcare.gov\ndev.dashboard.healthcare.gov\ndev.fdai.healthcare.gov\nedit.dev.healthcare.gov\nedit.imp.healthcare.gov\nedit.test.healthcare.gov\nimp2b.healthcare.gov\nimp3.healthcare.gov\nimpl0.fdai.healthcare.gov\nimpl0.ies.api.healthcare.gov\nimpl1a.fdai.healthcare.gov\nimpl1a.ies.api.healthcare.gov\nimpl1b.ies.api.healthcare.gov\nimpl2b.dsrs.api.healthcare.gov\nimpl2b.ies.api.healthcare.gov\nimpl2b.mcr.api.healthcare.gov\nimpl2.ies.api.healthcare.gov\nimpl3.dsrs.api.healthcare.gov\nimpl3.ies.api.healthcare.gov\nimpl3.mcr.api.healthcare.gov\nimpl3.ses.api.healthcare.gov\nimpl.dashboard.healthcare.gov\npoc.dashboard.healthcare.gov\ntest0.fdai.healthcare.gov\ntest0.ies.api.healthcare.gov\ntest1.fdai.healthcare.gov\ntest1.ies.api.healthcare.gov\ntest2.ies.api.healthcare.gov\ntest3.ies.api.healthcare.gov\ntest4.dsrs.api.healthcare.gov\ntest4.healthcare.gov\ntest4.ies.api.healthcare.gov\ntest4.mcr.api.healthcare.gov\ntest5.dsrs.api.healthcare.gov\ntest5.ies.api.healthcare.gov\ntest5.mcr.api.healthcare.gov\ntest5.ses.api.healthcare.gov\ntest.dashboard.healthcare.gov\ntest.fdai.healthcare.gov\ntestpe1.ies.api.healthcare.gov\nuat0.fdai.healthcare.gov\nuat0.ies.api.healthcare.gov",
-    "id": 27762900162,
+    "id": 27848610547,
     "not_before": "2026-07-07T00:00:00",
     "not_after": "2027-01-21T23:59:59",
     "serial_number": "045e6a20a20bdff6fbd2d97c7377161f",
@@ -1951,7 +1995,7 @@
     "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G3 TLS ECC SHA384 2020 CA1",
     "common_name": "test4.healthcare.gov",
     "name_value": "dev1.fdai.healthcare.gov\ndev.dashboard.healthcare.gov\ndev.fdai.healthcare.gov\nedit.dev.healthcare.gov\nedit.imp.healthcare.gov\nedit.test.healthcare.gov\nimp2b.healthcare.gov\nimp3.healthcare.gov\nimpl0.fdai.healthcare.gov\nimpl0.ies.api.healthcare.gov\nimpl1a.fdai.healthcare.gov\nimpl1a.ies.api.healthcare.gov\nimpl1b.ies.api.healthcare.gov\nimpl2b.dsrs.api.healthcare.gov\nimpl2b.ies.api.healthcare.gov\nimpl2b.mcr.api.healthcare.gov\nimpl2.ies.api.healthcare.gov\nimpl3.dsrs.api.healthcare.gov\nimpl3.ies.api.healthcare.gov\nimpl3.mcr.api.healthcare.gov\nimpl3.ses.api.healthcare.gov\nimpl.dashboard.healthcare.gov\npoc.dashboard.healthcare.gov\ntest0.fdai.healthcare.gov\ntest0.ies.api.healthcare.gov\ntest1.fdai.healthcare.gov\ntest1.ies.api.healthcare.gov\ntest2.ies.api.healthcare.gov\ntest3.ies.api.healthcare.gov\ntest4.dsrs.api.healthcare.gov\ntest4.healthcare.gov\ntest4.ies.api.healthcare.gov\ntest4.mcr.api.healthcare.gov\ntest5.dsrs.api.healthcare.gov\ntest5.ies.api.healthcare.gov\ntest5.mcr.api.healthcare.gov\ntest5.ses.api.healthcare.gov\ntest.dashboard.healthcare.gov\ntest.fdai.healthcare.gov\ntestpe1.ies.api.healthcare.gov\nuat0.fdai.healthcare.gov\nuat0.ies.api.healthcare.gov",
-    "id": 27848610547,
+    "id": 27762900162,
     "not_before": "2026-07-07T00:00:00",
     "not_after": "2027-01-21T23:59:59",
     "serial_number": "045e6a20a20bdff6fbd2d97c7377161f",
@@ -2017,10 +2061,10 @@
     "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
     "common_name": "fdai.healthcare.gov",
     "name_value": "fdai.healthcare.gov",
-    "id": 27620432604,
+    "id": 27620289186,
     "not_before": "2026-07-01T00:00:00",
     "not_after": "2027-01-14T23:59:59",
-    "serial_number": "0bc2d5cf5f73864cd4c15d3aafc49c0d",
+    "serial_number": "065d69e5c389c4f428d40fb6c9d9903f",
     "result_count": 2
   },
   {
@@ -2028,10 +2072,10 @@
     "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
     "common_name": "fdai.healthcare.gov",
     "name_value": "fdai.healthcare.gov",
-    "id": 27620289186,
+    "id": 27620432604,
     "not_before": "2026-07-01T00:00:00",
     "not_after": "2027-01-14T23:59:59",
-    "serial_number": "065d69e5c389c4f428d40fb6c9d9903f",
+    "serial_number": "0bc2d5cf5f73864cd4c15d3aafc49c0d",
     "result_count": 2
   },
   {
@@ -2501,7 +2545,7 @@
     "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G3 TLS ECC SHA384 2020 CA1",
     "common_name": "www2.cms.gov",
     "name_value": "vpn.aws.healthcare.gov",
-    "id": 27064901636,
+    "id": 26919888673,
     "not_before": "2026-06-05T00:00:00",
     "not_after": "2026-12-08T23:59:59",
     "serial_number": "02a1df56e61f9f090a738760bc90113a",
@@ -2512,7 +2556,7 @@
     "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G3 TLS ECC SHA384 2020 CA1",
     "common_name": "www2.cms.gov",
     "name_value": "vpn.aws.healthcare.gov",
-    "id": 26919888673,
+    "id": 27064901636,
     "not_before": "2026-06-05T00:00:00",
     "not_after": "2026-12-08T23:59:59",
     "serial_number": "02a1df56e61f9f090a738760bc90113a",
@@ -2523,7 +2567,7 @@
     "issuer_name": "C=US, O=DigiCert Inc, OU=www.digicert.com, CN=GeoTrust TLS RSA CA G1",
     "common_name": "www2.healthcare.gov",
     "name_value": "address.api.healthcare.gov\ndashboard.healthcare.gov\ndr.ses.api.healthcare.gov\ndsrs.api.healthcare.gov\nedit.healthcare.gov\nfdai.healthcare.gov\nmcr.api.healthcare.gov\nses.api.healthcare.gov\nwww2.healthcare.gov",
-    "id": 27620475443,
+    "id": 26743537447,
     "not_before": "2026-05-30T00:00:00",
     "not_after": "2026-12-14T23:59:59",
     "serial_number": "0cd8f23b1cf89bdc9182bb87c84ac046",
@@ -2534,7 +2578,7 @@
     "issuer_name": "C=US, O=DigiCert Inc, OU=www.digicert.com, CN=GeoTrust TLS RSA CA G1",
     "common_name": "www2.healthcare.gov",
     "name_value": "address.api.healthcare.gov\ndashboard.healthcare.gov\ndr.ses.api.healthcare.gov\ndsrs.api.healthcare.gov\nedit.healthcare.gov\nfdai.healthcare.gov\nmcr.api.healthcare.gov\nses.api.healthcare.gov\nwww2.healthcare.gov",
-    "id": 26743537447,
+    "id": 27620475443,
     "not_before": "2026-05-30T00:00:00",
     "not_after": "2026-12-14T23:59:59",
     "serial_number": "0cd8f23b1cf89bdc9182bb87c84ac046",
@@ -2594,61 +2638,6 @@
     "not_after": "2026-12-07T23:59:59",
     "serial_number": "0862b5dc7d255eb7dfbddd5bca3701b0",
     "result_count": 42
-  },
-  {
-    "issuer_ca_id": 246719,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
-    "common_name": "dev.preview.healthcare.gov",
-    "name_value": "dev.preview.healthcare.gov",
-    "id": 26567026510,
-    "not_before": "2026-05-23T00:00:00",
-    "not_after": "2026-12-06T23:59:59",
-    "serial_number": "03f5bb1f0192b7620e32790a4992e971",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 246719,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
-    "common_name": "dashboard.healthcare.gov",
-    "name_value": "dashboard.healthcare.gov",
-    "id": 26522247765,
-    "not_before": "2026-05-21T00:00:00",
-    "not_after": "2026-12-04T23:59:59",
-    "serial_number": "037dcee56fc441d1d511080f46dc5773",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 247119,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
-    "common_name": "dev.dashboard.healthcare.gov",
-    "name_value": "dev.dashboard.healthcare.gov",
-    "id": 26522413439,
-    "not_before": "2026-05-21T00:00:00",
-    "not_after": "2026-12-04T23:59:59",
-    "serial_number": "0a0ecd9d5ab3d539cfc83b687fdd7ec7",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 246719,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
-    "common_name": "impl.dashboard.healthcare.gov",
-    "name_value": "impl.dashboard.healthcare.gov",
-    "id": 26522179036,
-    "not_before": "2026-05-21T00:00:00",
-    "not_after": "2026-12-04T23:59:59",
-    "serial_number": "0b316d3a74b44bc4a8397c0914b8674b",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 247119,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
-    "common_name": "test.dashboard.healthcare.gov",
-    "name_value": "test.dashboard.healthcare.gov",
-    "id": 26522489698,
-    "not_before": "2026-05-21T00:00:00",
-    "not_after": "2026-12-04T23:59:59",
-    "serial_number": "07881b303de0dd50d33eb2a89a108f5f",
-    "result_count": 2
   },
   {
     "issuer_ca_id": 247119,
@@ -3062,10 +3051,10 @@
     "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
     "common_name": "adobe-ep.healthcare.gov",
     "name_value": "adobe-ep.healthcare.gov",
-    "id": 23479515605,
+    "id": 23479631660,
     "not_before": "2025-12-31T00:00:00",
     "not_after": "2027-01-31T23:59:59",
-    "serial_number": "084c13427789bdbd068409e6f93605c1",
+    "serial_number": "0c4a5886a9df861b6cdde9eb6180a5ba",
     "result_count": 2
   },
   {
@@ -3073,10 +3062,10 @@
     "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
     "common_name": "adobe-ep.healthcare.gov",
     "name_value": "adobe-ep.healthcare.gov",
-    "id": 23479631660,
+    "id": 23479515605,
     "not_before": "2025-12-31T00:00:00",
     "not_after": "2027-01-31T23:59:59",
-    "serial_number": "0c4a5886a9df861b6cdde9eb6180a5ba",
+    "serial_number": "084c13427789bdbd068409e6f93605c1",
     "result_count": 2
   },
   {
@@ -3242,39 +3231,6 @@
     "not_before": "2025-11-17T00:00:00",
     "not_after": "2026-12-16T23:59:59",
     "serial_number": "0a7a7563bbd7bfe8524fd6784851b696",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 247119,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
-    "common_name": "sls-elb.dev.healthcare.gov",
-    "name_value": "sls-elb.dev.healthcare.gov",
-    "id": 22214779532,
-    "not_before": "2025-11-05T00:00:00",
-    "not_after": "2026-12-04T23:59:59",
-    "serial_number": "0b683d0d1d7d0625cbda933a779dd63b",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 247119,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
-    "common_name": "sls-elb.test.healthcare.gov",
-    "name_value": "sls-elb.test.healthcare.gov",
-    "id": 22217821854,
-    "not_before": "2025-11-05T00:00:00",
-    "not_after": "2026-12-04T23:59:59",
-    "serial_number": "0781c38fdbc2e2e553b6b13c0743a215",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 247119,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
-    "common_name": "slsgw-elb.test.healthcare.gov",
-    "name_value": "slsgw-elb.test.healthcare.gov",
-    "id": 22214222641,
-    "not_before": "2025-11-05T00:00:00",
-    "not_after": "2026-12-04T23:59:59",
-    "serial_number": "04ded6a9451a86ada3c2e50544002875",
     "result_count": 2
   }
 ]
