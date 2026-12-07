@@ -13,7 +13,7 @@ Tracking technology stacks, IP address ranges, and autonomous system numbers (AS
 | Lint | [![Lint](https://github.com/fartbagxp/gov-domains/actions/workflows/lint.yml/badge.svg)](https://github.com/fartbagxp/gov-domains/actions/workflows/lint.yml) |
 
 <!-- BEGIN:timestamp -->
-_Last updated: 2026-11-30 20:53 UTC_
+_Last updated: 2026-12-07 21:29 UTC_
 <!-- END:timestamp -->
 
 ---
@@ -48,14 +48,14 @@ Data is collected automatically on a regular schedule and committed back to this
 <!-- BEGIN:overview-table -->
 | Category                      | Organizations | ASNs | IPv4 Prefixes | IPv6 Prefixes | Est. IPv4 Addresses |
 | :---                          | ---:          | ---: | ---:          | ---:          | ---:                |
-| **Federal Agencies**          |            87 |   87 |         7,975 |           273 |              320.8M |
-| **State Governments**         |            85 |   85 |         1,909 |            55 |               13.9M |
-| **City Governments**          |            53 |   53 |           392 |            10 |                1.3M |
-| **Hospital Systems**          |           544 |  544 |         1,643 |            18 |                4.8M |
-| **Health Insurers**           |            76 |   76 |           455 |            11 |              639.8K |
-| **Pharmacy Benefit Managers** |            13 |   13 |            96 |             — |              203.0K |
-| **Health IT Vendors**         |            40 |   40 |           109 |             6 |               72.2K |
-| **Academic Institutions**     |            20 |   20 |         1,241 |           111 |               27.2M |
+| **Federal Agencies**          |            87 |   87 |         7,930 |           275 |              320.9M |
+| **State Governments**         |            85 |   85 |         1,897 |            55 |               13.9M |
+| **City Governments**          |            53 |   53 |           397 |            10 |                1.3M |
+| **Hospital Systems**          |           544 |  544 |         1,651 |            18 |                4.9M |
+| **Health Insurers**           |            76 |   76 |           450 |            11 |              638.2K |
+| **Pharmacy Benefit Managers** |            13 |   13 |            95 |             — |              202.8K |
+| **Health IT Vendors**         |            40 |   40 |           114 |             6 |               73.5K |
+| **Academic Institutions**     |            20 |   20 |         1,255 |           111 |               27.2M |
 <!-- END:overview-table -->
 
 ---
@@ -72,17 +72,17 @@ Tracked in [`data/us-fed-gov-agencies.csv`](data/us-fed-gov-agencies.csv). Prefi
 | CDC     | Centers for Disease Control and Prevention (CDC)       |    1 |             2 |             — |               73.7K |
 | CIA     | Central Intelligence Agency                            |    1 |             — |             — |                   — |
 | CNCS    | AmeriCorps                                             |    1 |             — |             1 |                   — |
-| DHS     | Department of Homeland Security                        |    1 |            21 |             1 |               77.3K |
+| DHS     | Department of Homeland Security                        |    1 |            10 |             1 |               73.7K |
 | DOC     | Department of Commerce - Bureau of Economic Analysis   |    3 |             3 |             3 |               66.0K |
 | DOS-OIG | Department of State - Office of Inspector General      |    1 |             — |             1 |                   — |
-| DoD     | Department of Defense - Network Information Center     |   10 |         7,261 |            96 |              314.2M |
+| DoD     | Department of Defense - Network Information Center     |   10 |         7,230 |            96 |              314.3M |
 | DoL     | U.S. Department of Labor                               |    2 |            14 |            13 |                3.8K |
 | DoT     | US Department of Transportation                        |    1 |            20 |            34 |              269.3K |
 | EOP     | Executive Office of the President                      |    2 |             8 |             6 |               67.6K |
 | EPA     | Environmental Protection Agency (EPA)                  |    2 |             4 |             1 |              262.4K |
 | EXIM    | Export-Import Bank of the United States                |    1 |             — |             — |                   — |
 | FAA     | Federal Aviation Administration                        |    2 |            18 |             6 |              203.5K |
-| FBI     | Federal Bureau of Investigation - CJIS Division        |    1 |            30 |            13 |              138.0K |
+| FBI     | Federal Bureau of Investigation - CJIS Division        |    1 |            24 |            13 |              136.2K |
 | FDA     | Food and Drug Administration                           |    1 |             1 |             1 |               65.5K |
 | FDIC    | Federal Deposit Insurance Corporation                  |    1 |            13 |             — |                3.3K |
 | FEC     | Federal Election Commission                            |    1 |             — |             — |                   — |
@@ -93,20 +93,20 @@ Tracked in [`data/us-fed-gov-agencies.csv`](data/us-fed-gov-agencies.csv). Prefi
 | GAO     | Government Accountability Office                       |    1 |             — |             — |                   — |
 | GPO     | Government Publishing Office                           |    1 |             2 |             — |               67.6K |
 | GSA     | General Services Administration (GSA)                  |    1 |             — |             — |                   — |
-| HHS     | US Department of Health and Human Services             |    4 |            28 |             6 |              316.4K |
+| HHS     | US Department of Health and Human Services             |    4 |            27 |             6 |              300.0K |
 | HHS-OIG | HHS Office of Inspector General                        |    1 |             — |             — |                   — |
 | HUD-OIG | HUD Office of Inspector General                        |    1 |             1 |             1 |                 256 |
 | IHS     | Indian Health Service                                  |    1 |             9 |             2 |               68.1K |
-| IRS     | Internal Revenue Service                               |    1 |            13 |             4 |               13.6K |
-| LOC     | Library of Congress                                    |    1 |             1 |             — |               65.5K |
+| IRS     | Internal Revenue Service                               |    1 |            13 |             5 |               13.6K |
+| LOC     | Library of Congress                                    |    1 |             4 |             — |               67.1K |
 | NARA    | National Archives and Records Administration           |    1 |             5 |             — |               16.9K |
-| NASA    | National Aeronautics and Space Administration (NASA)   |    2 |           215 |             1 |                2.9M |
+| NASA    | National Aeronautics and Space Administration (NASA)   |    2 |           219 |             1 |                3.0M |
 | NCUA    | National Credit Union Administration                   |    1 |             3 |             — |                 768 |
 | NGA     | National Gallery of Art                                |    1 |             1 |             — |                4.1K |
 | NIH     | National Institutes of Health                          |    2 |            27 |             1 |              359.2K |
 | NIST    | National Institute of Standards and Technology         |    1 |            29 |             7 |               81.7K |
 | NOAA    | National Oceanic and Atmospheric Administration (NOAA) |    2 |            87 |            26 |              338.4K |
-| NRC     | Nuclear Regulatory Commission                          |    1 |            23 |            12 |               70.7K |
+| NRC     | Nuclear Regulatory Commission                          |    1 |            22 |            13 |               70.4K |
 | NSF     | National Science Foundation                            |    2 |             3 |             1 |               66.0K |
 | OPM     | Office of Personnel Management                         |    1 |             — |             — |                   — |
 | PBGC    | Pension Benefit Guaranty Corporation                   |    1 |             2 |             — |                 512 |
@@ -114,7 +114,7 @@ Tracked in [`data/us-fed-gov-agencies.csv`](data/us-fed-gov-agencies.csv). Prefi
 | SBA     | Small Business Administration                          |    1 |             — |             — |                   — |
 | SEC     | U.S. Securities and Exchange Commission                |    1 |            31 |             1 |               15.6K |
 | SI      | Smithsonian Institution                                |    1 |             6 |             1 |               63.7K |
-| SSA     | Social Security Administration                         |    1 |            13 |             6 |               54.0K |
+| SSA     | Social Security Administration                         |    1 |            11 |             6 |               53.5K |
 | SSS     | Selective Service System                               |    1 |             — |             — |                   — |
 | STB     | Surface Transportation Board                           |    1 |             — |             — |                   — |
 | USAID   | U.S. Agency for International Development              |    2 |             1 |             — |                 256 |
@@ -135,16 +135,16 @@ Tracked in [`data/us-state-gov-agencies.csv`](data/us-state-gov-agencies.csv). P
 <!-- BEGIN:state-gov-table -->
 | St   | Organization                                               | ASNs | IPv4 Prefixes | IPv6 Prefixes | Est. IPv4 Addresses |
 | :--- | :---                                                       | ---: | ---:          | ---:          | ---:                |
-| AK   | State of Alaska                                            |    1 |            14 |             — |              134.3K |
+| AK   | State of Alaska                                            |    1 |             7 |             — |              132.2K |
 | AL   | State of Alabama Office of Information Technology          |    1 |            16 |             — |                4.1K |
 | AR   | State of Arkansas                                          |    1 |            11 |             — |              370.2K |
 | AZ   | State of Arizona                                           |    1 |            17 |             — |              265.2K |
-| CA   | California Department of Technology                        |    1 |            22 |             — |              136.2K |
+| CA   | California Department of Technology                        |    1 |            24 |             — |              136.7K |
 | CA   | State of California Department of Food and Agriculture     |    1 |             — |             — |                   — |
 | CA   | State of California Department of Motor Vehicles           |    1 |             — |             — |                   — |
 | CA   | State of California Department of Technology               |    3 |            36 |             1 |                1.0M |
 | CO   | Governor's Office of Information Technology                |    1 |             4 |             — |              131.6K |
-| CT   | State of Connecticut Department of Information Technology  |    1 |            16 |             — |               63.2K |
+| CT   | State of Connecticut Department of Information Technology  |    1 |            15 |             — |               63.0K |
 | CT   | State of Connecticut Judicial Branch                       |    1 |            15 |             1 |                3.8K |
 | DE   | State of Delaware                                          |    1 |             2 |             1 |               65.5K |
 | FL   | Florida Department of Management Services                  |    1 |           798 |            22 |              893.2K |
@@ -169,7 +169,7 @@ Tracked in [`data/us-state-gov-agencies.csv`](data/us-state-gov-agencies.csv). P
 | ME   | State of Maine                                             |    1 |             1 |             — |                 256 |
 | MI   | Michigan State Government                                  |    1 |             9 |             — |              508.2K |
 | MN   | State of Minnesota                                         |    1 |            10 |             1 |              230.9K |
-| MO   | State of Missouri Office of Administration                 |    1 |             5 |             2 |               74.8K |
+| MO   | State of Missouri Office of Administration                 |    1 |             3 |             2 |               71.7K |
 | MS   | Mississippi Department of Information Technology Services  |    1 |             9 |             — |               22.3K |
 | MT   | State of Montana                                           |    1 |             3 |             — |               66.0K |
 | NC   | North Carolina Administrative Office of the Courts         |    1 |             4 |             — |                2.0K |
@@ -181,7 +181,7 @@ Tracked in [`data/us-state-gov-agencies.csv`](data/us-state-gov-agencies.csv). P
 | NH   | State of New Hampshire                                     |    1 |             4 |             — |                3.6K |
 | NJ   | NJOIT New Jersey Office of Information Technology          |    1 |            85 |             — |               21.8K |
 | NJ   | State of New Jersey Judiciary                              |    1 |             1 |             — |                 256 |
-| NM   | State of New Mexico                                        |    1 |           179 |             1 |              118.8K |
+| NM   | State of New Mexico                                        |    1 |           178 |             1 |              118.5K |
 | NV   | State of Nevada                                            |    1 |             3 |             — |              131.1K |
 | NV   | State of Nevada Legislature                                |    1 |             5 |             1 |                3.1K |
 | NY   | New York State                                             |    1 |            20 |             — |              145.4K |
@@ -189,11 +189,11 @@ Tracked in [`data/us-state-gov-agencies.csv`](data/us-state-gov-agencies.csv). P
 | NY   | New York State Department of Transportation                |    1 |             — |             — |                   — |
 | OH   | Department of Administrative Services                      |    1 |             6 |             — |              263.7K |
 | OK   | Oklahoma Office of Management & Enterprise Services        |    1 |            13 |             — |               28.4K |
-| OR   | State of Oregon                                            |    2 |            22 |             2 |              219.1K |
+| OR   | State of Oregon                                            |    2 |            20 |             2 |              218.6K |
 | PA   | Commonwealth of PA                                         |    1 |             — |             — |                   — |
 | RI   | State of Rhode Island                                      |    1 |             3 |             — |               35.3K |
 | RI   | State of Rhode Island General Assembly                     |    1 |             1 |             — |                 256 |
-| SC   | State of South Carolina                                    |    1 |            19 |             — |              103.7K |
+| SC   | State of South Carolina                                    |    1 |            18 |             — |              103.7K |
 | SD   | South Dakota State Government                              |    2 |             9 |             1 |              114.9K |
 | TN   | State of Tennessee                                         |    1 |            25 |             — |              524.5K |
 | TN   | Tennessee Valley Authority                                 |    1 |            15 |             1 |              264.4K |
@@ -224,10 +224,10 @@ Tracked in [`data/us-city-gov-agencies.csv`](data/us-city-gov-agencies.csv). Pre
 | AZ   | City of Phoenix                                          |    3 |            35 |             — |               23.8K |
 | AZ   | City of Tucson                                           |    1 |             2 |             — |               65.8K |
 | AZ   | City of Tucson Wireless                                  |    1 |             — |             — |                   — |
-| CA   | City and County of San Francisco                         |    1 |             1 |             1 |                 256 |
+| CA   | City and County of San Francisco                         |    1 |             3 |             1 |                1.0K |
 | CA   | City of Los Angeles                                      |    1 |            19 |             — |                4.9K |
 | CA   | City of Sacramento                                       |    1 |             4 |             — |                1.0K |
-| CA   | City of San Diego                                        |    1 |             6 |             — |                1.5K |
+| CA   | City of San Diego                                        |    1 |             7 |             — |                1.8K |
 | CA   | City of San Jose                                         |    1 |            25 |             1 |               10.8K |
 | CO   | City and County of Denver                                |    1 |             3 |             — |               66.0K |
 | CO   | Denver International Airport                             |    1 |             9 |             — |                2.6K |
@@ -250,7 +250,7 @@ Tracked in [`data/us-city-gov-agencies.csv`](data/us-city-gov-agencies.csv). Pre
 | NV   | City of Las Vegas                                        |    2 |             2 |             1 |                1.3K |
 | NY   | City of New York                                         |    1 |            23 |             — |              336.4K |
 | NY   | City of New York Public Safety                           |    1 |            12 |             6 |                3.8K |
-| NY   | New York City Board of Education                         |    1 |            24 |             — |              122.6K |
+| NY   | New York City Board of Education                         |    1 |            22 |             — |              114.4K |
 | NY   | New York City Board of Elections                         |    1 |             1 |             — |                2.0K |
 | NY   | New York City Employees Retirement System                |    1 |             1 |             — |                 256 |
 | NY   | New York City Health and Hospitals Corporation           |    1 |            15 |             — |               15.1K |
@@ -260,9 +260,9 @@ Tracked in [`data/us-city-gov-agencies.csv`](data/us-city-gov-agencies.csv). Pre
 | PA   | City of Philadelphia                                     |    1 |             3 |             — |               66.3K |
 | PA   | City of Pittsburgh                                       |    1 |             1 |             — |               16.4K |
 | TN   | City of Memphis                                          |    1 |             2 |             — |                2.0K |
-| TX   | City of Austin                                           |    1 |            19 |             — |                8.7K |
+| TX   | City of Austin                                           |    1 |            20 |             — |                9.0K |
 | TX   | City of Austin Public Safety                             |    1 |             — |             — |                   — |
-| TX   | City of Dallas                                           |    1 |             — |             — |                   — |
+| TX   | City of Dallas                                           |    1 |             3 |             — |                1.0K |
 | TX   | City of Houston                                          |    1 |            14 |             — |                3.6K |
 | TX   | City of Houston Public Works                             |    1 |             1 |             — |                 256 |
 | TX   | City of San Antonio                                      |    1 |            37 |             — |               75.8K |
@@ -285,6 +285,7 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | NewYork-Presbyterian Hospital                                                                           |    2 |            31 |             — |              672.8K |
 | UPMC                                                                                                    |    5 |            15 |             1 |              272.4K |
 | Mass General Brigham Incorporated                                                                       |    1 |             5 |             — |              197.1K |
+| Spectrum Health                                                                                         |    1 |             8 |             — |              140.3K |
 | Mayo Foundation for Medical Education and Research                                                      |    1 |            15 |             — |              137.2K |
 | Cleveland Clinic Foundation                                                                             |    1 |            13 |             — |              135.4K |
 | Danbury Hospital - ITG                                                                                  |    1 |            10 |             — |              134.4K |
@@ -311,16 +312,16 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | The University Of Texas M.D. Anderson Cancer Center                                                     |    1 |             5 |             — |               66.6K |
 | Unity Health System                                                                                     |    2 |             5 |             — |               66.6K |
 | Texas Tech University Health Sciences Center                                                            |    1 |             4 |             1 |               66.0K |
-| University of California Davis Medical Center                                                           |    1 |             3 |             — |               66.0K |
 | Harris County Hospital District                                                                         |    1 |             2 |             — |               65.8K |
 | BJC HEALTH SYSTEM                                                                                       |    1 |             1 |             — |               65.5K |
 | Dartmouth-Hitchcock Medical Center                                                                      |    1 |             1 |             — |               65.5K |
 | Erie County Medical Center                                                                              |    1 |             1 |             — |               65.5K |
+| University of California Davis Medical Center                                                           |    1 |             1 |             — |               65.5K |
 | Vanderbilt University Medical Center                                                                    |    1 |             1 |             1 |               65.5K |
 | Detroit Medical Center                                                                                  |    1 |            30 |             — |               53.0K |
-| Eisenhower Medical Center                                                                               |    1 |             3 |             — |               33.3K |
+| Eisenhower Medical Center                                                                               |    1 |             1 |             — |               32.8K |
 | University of New Mexico Health Sciences Center                                                         |    1 |             2 |             — |               32.8K |
-| Kaiser Foundation Health Plan, Inc.                                                                     |    2 |            42 |             1 |               31.0K |
+| Kaiser Foundation Health Plan, Inc.                                                                     |    2 |            43 |             1 |               31.2K |
 | Allegheny Health Network                                                                                |    1 |            18 |             — |               26.1K |
 | Adventist Health System Sunbelt Healthcare Corporation                                                  |    1 |            14 |             — |               23.6K |
 | USC-University Hospital                                                                                 |    1 |            45 |             — |               21.8K |
@@ -330,10 +331,10 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | LSU Health Sciences Center                                                                              |    1 |            27 |             — |               14.8K |
 | Texas Tech University Health Sciences Center at El Paso                                                 |    1 |             2 |             1 |               12.3K |
 | Columbia/HCA Healthcare, Inc.                                                                           |    1 |            44 |             — |               11.8K |
-| CommonSpirit Health                                                                                     |    2 |            18 |             — |               11.5K |
+| CommonSpirit Health                                                                                     |    2 |            17 |             — |               11.3K |
 | Christus Health                                                                                         |    1 |            22 |             — |                9.5K |
+| Providence Health & Services                                                                            |    4 |            27 |             — |                9.5K |
 | Froedtert Memorial Lutheran Hospital, Inc.                                                              |    1 |             4 |             — |                9.2K |
-| Providence Health & Services                                                                            |    4 |            26 |             — |                9.2K |
 | Dignity Health                                                                                          |    1 |             4 |             — |                8.7K |
 | Scripps Health                                                                                          |    1 |             3 |             — |                8.7K |
 | Baylor Health Care System                                                                               |    2 |            11 |             — |                8.4K |
@@ -371,11 +372,11 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | Benefis Health System                                                                                   |    1 |             7 |             — |                3.3K |
 | Inova Health System Foundation                                                                          |    1 |             4 |             — |                3.3K |
 | North Shore Long Island Jewish Health System                                                            |    1 |            10 |             — |                3.3K |
+| Northside Hospital                                                                                      |    1 |             9 |             — |                3.3K |
 | Comanche County Memorial Hospital                                                                       |    1 |             2 |             — |                3.1K |
 | Hartford Hospital                                                                                       |    1 |            12 |             — |                3.1K |
 | St. Elizabeth Medical Center, Inc.                                                                      |    1 |            12 |             — |                3.1K |
 | Cincinnati Children's Hospital Medical Center                                                           |    1 |             7 |             — |                2.8K |
-| Northside Hospital                                                                                      |    1 |             6 |             — |                2.8K |
 | St. Joseph Health System                                                                                |    1 |             9 |             — |                2.8K |
 | Concord Hospital                                                                                        |    1 |             6 |             — |                2.6K |
 | IMMANUEL MEDICAL CENTER                                                                                 |    1 |             2 |             — |                2.6K |
@@ -410,7 +411,6 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | Tampa General Hospital                                                                                  |    1 |             6 |             — |                1.5K |
 | York Hospital                                                                                           |    2 |             6 |             — |                1.5K |
 | CHILDRENS HOSPITAL OF ORANGE COUNTY                                                                     |    1 |             5 |             — |                1.3K |
-| DEACONESS HOSPITAL, Inc.                                                                                |    1 |             5 |             — |                1.3K |
 | Elliot Health System                                                                                    |    1 |             2 |             — |                1.3K |
 | Gundersen Lutheran Medical Center, Inc.                                                                 |    1 |             5 |             — |                1.3K |
 | Holzer Health System                                                                                    |    1 |             5 |             — |                1.3K |
@@ -427,7 +427,6 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | ADVENTIST HEALTH SYSTEM/SUNBELT, INC.                                                                   |    1 |             3 |             — |                1.0K |
 | Alaska Native Medical Center                                                                            |    1 |             1 |             — |                1.0K |
 | Asante Health System                                                                                    |    1 |             1 |             — |                1.0K |
-| Boston Medical Center                                                                                   |    1 |             4 |             — |                1.0K |
 | Brockton Hospital                                                                                       |    1 |             4 |             — |                1.0K |
 | Carolinas Healthcare System                                                                             |    1 |             2 |             — |                1.0K |
 | Cooper University Hospital                                                                              |    1 |             2 |             — |                1.0K |
@@ -436,6 +435,7 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | ECTOR COUNTY HOSPITAL DISTRICT                                                                          |    1 |             1 |             — |                1.0K |
 | Essentia Health East                                                                                    |    1 |             4 |             — |                1.0K |
 | Froedtert South, Inc.                                                                                   |    2 |             3 |             — |                1.0K |
+| HEALTH AND HOSPITAL CORPORATION OF MARION COUNTY                                                        |    1 |             4 |             — |                1.0K |
 | Hackensack University Medical Center                                                                    |    1 |             4 |             — |                1.0K |
 | Hospital for Special Surgery                                                                            |    1 |             3 |             — |                1.0K |
 | Huntsville Hospital                                                                                     |    1 |             4 |             — |                1.0K |
@@ -456,6 +456,7 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | Presence Health Network                                                                                 |    1 |             4 |             — |                1.0K |
 | Renown Health                                                                                           |    1 |             1 |             1 |                1.0K |
 | St. Joseph's Medical Center                                                                             |    1 |             1 |             — |                1.0K |
+| St. Mary's Medical Center, Inc.                                                                         |    2 |             4 |             1 |                1.0K |
 | Straub Clinic & Hospital                                                                                |    1 |             4 |             — |                1.0K |
 | University Medical Center                                                                               |    1 |             2 |             — |                1.0K |
 | ANNE ARUNDEL MEDICAL CENTER                                                                             |    1 |             3 |             — |                 768 |
@@ -463,7 +464,6 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | Children's Medical Center of Dallas                                                                     |    1 |             3 |             — |                 768 |
 | Cook Children's Health Care System                                                                      |    1 |             2 |             — |                 768 |
 | DuBois Regional Medical Center                                                                          |    2 |             2 |             — |                 768 |
-| HEALTH AND HOSPITAL CORPORATION OF MARION COUNTY                                                        |    1 |             3 |             — |                 768 |
 | Hennepin County Medical Center                                                                          |    1 |             3 |             — |                 768 |
 | La Rabida Hospital                                                                                      |    1 |             3 |             — |                 768 |
 | MJHS Health System                                                                                      |    1 |             2 |             — |                 768 |
@@ -473,7 +473,7 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | Peninsula Regional Medical Center                                                                       |    1 |             3 |             — |                 768 |
 | Providence Hospital                                                                                     |    1 |             3 |             — |                 768 |
 | Rady Children's Hospital - San Diego                                                                    |    1 |             3 |             — |                 768 |
-| St. Mary's Medical Center, Inc.                                                                         |    2 |             3 |             1 |                 768 |
+| The Health Care Authority for Baptist Health, An Affiliate of UAB Health System                         |    1 |             3 |             — |                 768 |
 | Thorek Memorial Hospital                                                                                |    1 |             3 |             — |                 768 |
 | Tri-City Medical Center                                                                                 |    1 |             2 |             — |                 768 |
 | Willis-Knighton Medical Center                                                                          |    1 |             3 |             — |                 768 |
@@ -483,6 +483,7 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | Baycare Health System, Inc.                                                                             |    1 |             1 |             — |                 512 |
 | Blessing Hospital                                                                                       |    1 |             2 |             — |                 512 |
 | Blythedale Children's Hospital                                                                          |    1 |             2 |             — |                 512 |
+| Boston Medical Center                                                                                   |    1 |             2 |             — |                 512 |
 | Butler Memorial Hospital                                                                                |    1 |             2 |             — |                 512 |
 | CARE NEW ENGLAND HEALTH SYSTEM                                                                          |    1 |             2 |             — |                 512 |
 | CGH Medical Center                                                                                      |    1 |             2 |             — |                 512 |
@@ -514,8 +515,10 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | Mercy Medical Center                                                                                    |    1 |             2 |             — |                 512 |
 | Miami Children's Hospital                                                                               |    1 |             1 |             — |                 512 |
 | Montgomery County Hospital District                                                                     |    1 |             2 |             — |                 512 |
+| Mount Nittany Medical Center                                                                            |    1 |             2 |             — |                 512 |
 | NCH Healthcare System, Inc.                                                                             |    1 |             2 |             — |                 512 |
 | Norman Regional Health System                                                                           |    1 |             1 |             — |                 512 |
+| Penn Medicine                                                                                           |    1 |             2 |             — |                 512 |
 | Pomona Valley Hospital Medical Center                                                                   |    1 |             2 |             — |                 512 |
 | Providence Health Plan                                                                                  |    1 |             2 |             — |                 512 |
 | RIVERVIEW HOSPITAL                                                                                      |    1 |             2 |             — |                 512 |
@@ -546,7 +549,6 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | Arkansas Children's Hospital                                                                            |    1 |             1 |             — |                 256 |
 | Aspen Valley Hospital                                                                                   |    1 |             1 |             — |                 256 |
 | Atlanticare Health System Inc.                                                                          |    1 |             1 |             — |                 256 |
-| BARRETT HOSPITAL AND HEALHCARE                                                                          |    1 |             1 |             — |                 256 |
 | BROADLAWNS MEDICAL CENTER                                                                               |    1 |             1 |             — |                 256 |
 | Baptist Health System                                                                                   |    1 |             1 |             — |                 256 |
 | Baptist Health System of Alabama                                                                        |    1 |             1 |             — |                 256 |
@@ -693,6 +695,7 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | Scottish Rite Hospital for Children                                                                     |    1 |             1 |             — |                 256 |
 | Shannon Medical Center                                                                                  |    1 |             1 |             — |                 256 |
 | Sierra View District Hospital                                                                           |    1 |             1 |             — |                 256 |
+| Silver Cross Hospital                                                                                   |    1 |             1 |             — |                 256 |
 | Southeast Alabama Medical Center                                                                        |    1 |             1 |             — |                 256 |
 | Southern Illinois Hospital Services                                                                     |    1 |             1 |             — |                 256 |
 | Southern Tennessee Regional Health System Winchester                                                    |    1 |             1 |             — |                 256 |
@@ -716,7 +719,6 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | The Children's Hospital of Alabama                                                                      |    1 |             1 |             — |                 256 |
 | The Children's Mercy Hospital                                                                           |    1 |             1 |             — |                 256 |
 | The Harrison Memorrial Hospital, Inc.                                                                   |    1 |             1 |             — |                 256 |
-| The Health Care Authority for Baptist Health, An Affiliate of UAB Health System                         |    1 |             1 |             — |                 256 |
 | The New London Hospital Association, Inc                                                                |    1 |             1 |             — |                 256 |
 | The Queen's Medical Center                                                                              |    1 |             1 |             — |                 256 |
 | Thibodaux Regional Medical Center                                                                       |    1 |             1 |             — |                 256 |
@@ -727,7 +729,6 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | UP Health System - Marquette                                                                            |    1 |             1 |             — |                 256 |
 | Union Hospital, Inc.                                                                                    |    1 |             1 |             — |                 256 |
 | University Medical Center of Southern Nevada                                                            |    1 |             1 |             — |                 256 |
-| VALLEY VIEW HOSPITAL ASSOCIATION                                                                        |    1 |             1 |             — |                 256 |
 | Valley Children's Hospital                                                                              |    1 |             1 |             — |                 256 |
 | Valley County Health System                                                                             |    1 |             1 |             — |                 256 |
 | WITHAM HOSPITAL                                                                                         |    1 |             1 |             — |                 256 |
@@ -741,6 +742,7 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | Williamson Medical Center                                                                               |    1 |             1 |             — |                 256 |
 | AMERICAN SOCIETY OF HEALTH SYSTEM PHARMACISTS                                                           |    1 |             — |             — |                   — |
 | Akron General Medical Center                                                                            |    1 |             — |             — |                   — |
+| BARRETT HOSPITAL AND HEALHCARE                                                                          |    1 |             — |             — |                   — |
 | Beatrice Community Hospital and Health Center, Inc.                                                     |    1 |             — |             — |                   — |
 | Beth Israel Deaconess Medical Center                                                                    |    1 |             — |             — |                   — |
 | Boca Raton Regional Hospital Inc.                                                                       |    1 |             — |             — |                   — |
@@ -752,6 +754,7 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | Children's National Hospital                                                                            |    1 |             — |             — |                   — |
 | Citizens Medical Center                                                                                 |    1 |             — |             — |                   — |
 | Concord Hospital - Laconia                                                                              |    1 |             — |             — |                   — |
+| DEACONESS HOSPITAL, Inc.                                                                                |    1 |             — |             — |                   — |
 | EMANUEL MEDICAL CENTER, INC                                                                             |    1 |             — |             — |                   — |
 | Egleston Children's Hospital                                                                            |    1 |             — |             — |                   — |
 | F.F. Thompson Health System, Inc.                                                                       |    1 |             — |             — |                   — |
@@ -762,20 +765,16 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | Luthern General Health System                                                                           |    1 |             — |             — |                   — |
 | Memorial Hospital                                                                                       |    1 |             — |             — |                   — |
 | Mother Frances Hospital Regional Health Care Center                                                     |    1 |             — |             — |                   — |
-| Mount Nittany Medical Center                                                                            |    1 |             — |             — |                   — |
 | Nashville General Hospital                                                                              |    1 |             — |             — |                   — |
 | North Valley Hospital                                                                                   |    1 |             — |             1 |                   — |
 | Oregon Health Network, Inc.                                                                             |    1 |             — |             — |                   — |
 | Parrish Medical Center                                                                                  |    1 |             — |             — |                   — |
 | Pender Community Hospital District                                                                      |    1 |             — |             — |                   — |
-| Penn Medicine                                                                                           |    1 |             — |             — |                   — |
 | Robert Wood Johnson University Hospital                                                                 |    1 |             — |             — |                   — |
 | SWEDISH MEDICAL CENTER                                                                                  |    1 |             — |             — |                   — |
 | Saint Joseph's Hospital & Medical Center                                                                |    1 |             — |             — |                   — |
 | Saint Joseph's Hospital of Atlanta, Inc.                                                                |    1 |             — |             — |                   — |
 | Sapient Health Network                                                                                  |    1 |             — |             — |                   — |
-| Silver Cross Hospital                                                                                   |    1 |             — |             — |                   — |
-| Spectrum Health                                                                                         |    1 |             — |             — |                   — |
 | Springhill Memorial Hospital                                                                            |    1 |             — |             — |                   — |
 | St. Joseph Hospital                                                                                     |    1 |             — |             — |                   — |
 | THE HARDIN MEMORIAL HOSPITAL FOUNDATION, INC.                                                           |    1 |             — |             — |                   — |
@@ -786,6 +785,7 @@ Tracked in [`data/us-hospital-systems.csv`](data/us-hospital-systems.csv). Prefi
 | University Hospital                                                                                     |    1 |             — |             — |                   — |
 | University of Alabama at Birmingham Medical Center                                                      |    1 |             — |             — |                   — |
 | University of Calif. S.F. - Hospital Info Sys                                                           |    1 |             — |             — |                   — |
+| VALLEY VIEW HOSPITAL ASSOCIATION                                                                        |    1 |             — |             — |                   — |
 | Wabash General Hospital District                                                                        |    1 |             — |             — |                   — |
 | Waianae District Comprehensive Health & Hospital Board Inc                                              |    1 |             — |             — |                   — |
 | West Jefferson Medical Center                                                                           |    1 |             — |             — |                   — |
@@ -802,13 +802,13 @@ Tracked in [`data/us-health-insurance.csv`](data/us-health-insurance.csv). Prefi
 | :---                                                                  | ---: | ---:          | ---:          | ---:                |
 | Blue Cross Blue Shield of Michigan Mutual Insurance                   |    1 |             9 |             — |              100.1K |
 | Anthem Broadband                                                      |    4 |            42 |             3 |               74.5K |
-| HealthPlan Services, Inc.                                             |    1 |             6 |             — |               66.8K |
+| HealthPlan Services, Inc.                                             |    1 |             2 |             — |               65.8K |
 | Independence Blue Cross                                               |    1 |             1 |             — |               65.5K |
 | CIGNA                                                                 |    2 |            47 |             — |               61.4K |
 | Centene Corporation                                                   |    4 |            47 |             — |               37.4K |
 | Aetna, Inc.                                                           |    1 |            20 |             — |               37.1K |
 | HUMANA                                                                |    1 |            59 |             — |               33.0K |
-| Kaiser Foundation Health Plan, Inc.                                   |    2 |            42 |             1 |               31.0K |
+| Kaiser Foundation Health Plan, Inc.                                   |    2 |            43 |             1 |               31.2K |
 | Blue Cross and Blue Shield of North Carolina                          |    1 |             6 |             — |               29.4K |
 | Magellan Health Services                                              |    1 |            14 |             — |               20.2K |
 | Elevance Health, Inc.                                                 |    1 |            13 |             6 |               16.9K |
@@ -817,7 +817,7 @@ Tracked in [`data/us-health-insurance.csv`](data/us-health-insurance.csv). Prefi
 | Highmark Inc                                                          |    1 |            22 |             — |                5.6K |
 | Premera Blue Cross                                                    |    3 |             9 |             — |                5.4K |
 | Blue Cross Blue Shield of South Carolina                              |    1 |             7 |             — |                4.9K |
-| WELLMARK BLUE CROSS AND BLUE SHIELD                                   |    1 |            11 |             — |                4.9K |
+| WELLMARK BLUE CROSS AND BLUE SHIELD                                   |    1 |             9 |             — |                4.1K |
 | Blue Cross Blue Shield of Illinois or Blue Cross Blue Shield of Texas |    7 |             9 |             — |                2.3K |
 | Blue Cross Blue Shield of Nebraska                                    |    1 |             3 |             — |                2.3K |
 | Blue Shield of California                                             |    4 |             8 |             — |                2.3K |
@@ -866,7 +866,7 @@ Tracked in [`data/us-pharmacy-benefit-managers.csv`](data/us-pharmacy-benefit-ma
 | MedImpact Healthcare Systems, Inc. |    1 |             8 |             — |                2.6K |
 | Walgreens Co                       |    1 |             6 |             — |                1.5K |
 | Navitus Health Solutions, LLC      |    1 |             2 |             — |                 512 |
-| Diplomat Pharmacy, Inc             |    1 |             1 |             — |                 256 |
+| Diplomat Pharmacy, Inc             |    1 |             — |             — |                   — |
 | Medco Health Solutions, Inc        |    1 |             — |             — |                   — |
 | Rite Aid Corporation               |    1 |             — |             — |                   — |
 <!-- END:pbm-table -->
@@ -879,8 +879,8 @@ Includes EHR systems (Epic, Cerner/Oracle), clinical networks, and health data p
 | Organization                                 | ASNs | IPv4 Prefixes | IPv6 Prefixes | Est. IPv4 Addresses |
 | :---                                         | ---: | ---:          | ---:          | ---:                |
 | Cerner Corporation                           |    5 |            27 |             — |               38.7K |
+| Athenahealth                                 |    7 |            21 |             — |                9.2K |
 | Cardinal Health, Inc.                        |    4 |            29 |             2 |                8.4K |
-| Athenahealth                                 |    7 |            16 |             — |                7.9K |
 | Carelon Behavioral Health, Inc.              |    1 |             7 |             — |                3.6K |
 | Inovalon Inc.                                |    1 |             5 |             — |                3.1K |
 | Microsoft Corporation                        |    4 |             5 |             3 |                3.1K |
@@ -909,46 +909,46 @@ Top technologies detected across actively scanned government domains via httpx f
 <!-- BEGIN:tech-table -->
 | Technology                  | Domains | Example Domains                            |
 | :---                        | ---:    | :---                                       |
-| HSTS                        |   10620 | acf.gov, americabydesign.gov, archives.gov |
-| Amazon Web Services         |    2891 | acf.gov, archives.gov, atf.gov             |
-| Amazon CloudFront           |    1929 | acf.gov, archives.gov, cancer.gov          |
-| Apache HTTP Server          |    1345 | acf.gov, cancer.gov, cbp.gov               |
-| HTTP/3                      |    1332 | acf.gov, americabydesign.gov, bls.gov      |
-| Cloudflare                  |    1264 | acf.gov, americabydesign.gov, atf.gov      |
-| jQuery                      |     827 | acf.gov, archives.gov, cancer.gov          |
-| Azure                       |     711 | cdc.gov, cms.gov, dhs.gov                  |
-| Cloudflare Bot Management   |     711 | acf.gov, atf.gov, bis.gov                  |
-| Microsoft ASP.NET           |     698 | acf.gov, archives.gov, atf.gov             |
-| PHP                         |     664 | acf.gov, archives.gov, cancer.gov          |
-| Amazon ELB                  |     590 | acf.gov, archives.gov, cancer.gov          |
-| Amazon S3                   |     569 | acf.gov, archives.gov, cancer.gov          |
-| Nginx                       |     555 | acf.gov, archives.gov, atf.gov             |
-| Akamai                      |     553 | cbp.gov, cisa.gov, cms.gov                 |
-| Windows Server              |     553 | acf.gov, archives.gov, atf.gov             |
-| IIS:10.0                    |     544 | acf.gov, archives.gov, atf.gov             |
-| Azure Front Door            |     534 | cdc.gov, doe.gov, ed.gov                   |
-| Google Analytics            |     520 | acf.gov, archives.gov, cancer.gov          |
-| Google Tag Manager          |     438 | acf.gov, archives.gov, cancer.gov          |
-| Bootstrap                   |     335 | acf.gov, archives.gov, cancer.gov          |
-| Java                        |     306 | acf.gov, atf.gov, cancer.gov               |
-| Drupal:11                   |     266 | acf.gov, archives.gov, cancer.gov          |
-| F5 BigIP                    |     260 | archives.gov, bls.gov, cancer.gov          |
-| Amazon ALB                  |     256 | acf.gov, archives.gov, cancer.gov          |
-| USWDS                       |     241 | acf.gov, cancer.gov, cdc.gov               |
-| jsDelivr                    |     236 | acf.gov, cancer.gov, cbp.gov               |
-| Cloudflare Browser Insights |     234 | americabydesign.gov, census.gov, dhs.gov   |
-| jQuery CDN                  |     207 | acf.gov, cancer.gov, cdc.gov               |
-| cdnjs                       |     191 | cdc.gov, cms.gov, doe.gov                  |
-| Akamai Bot Manager          |     189 | cms.gov, dot.gov, ed.gov                   |
-| MySQL                       |     188 | archives.gov, cancer.gov, cdc.gov          |
-| Varnish                     |     181 | acf.gov, atf.gov, cdc.gov                  |
-| Modernizr                   |     180 | acf.gov, cdc.gov, census.gov               |
+| HSTS                        |   10846 | acf.gov, americabydesign.gov, archives.gov |
+| Amazon Web Services         |    2991 | acf.gov, archives.gov, atf.gov             |
+| Amazon CloudFront           |    2013 | acf.gov, archives.gov, cancer.gov          |
+| HTTP/3                      |    1447 | acf.gov, americabydesign.gov, bls.gov      |
+| Apache HTTP Server          |    1286 | acf.gov, cancer.gov, cbp.gov               |
+| Cloudflare                  |    1212 | americabydesign.gov, atf.gov, bis.gov      |
+| jQuery                      |     821 | acf.gov, archives.gov, cancer.gov          |
+| PHP                         |     814 | acf.gov, archives.gov, cancer.gov          |
+| Azure                       |     717 | cdc.gov, cms.gov, dhs.gov                  |
+| Akamai                      |     686 | cbp.gov, cisa.gov, cms.gov                 |
+| Microsoft ASP.NET           |     686 | acf.gov, archives.gov, atf.gov             |
+| Cloudflare Bot Management   |     670 | atf.gov, bis.gov, bjs.gov                  |
+| Google Analytics            |     611 | acf.gov, archives.gov, cancer.gov          |
+| Amazon ELB                  |     578 | acf.gov, archives.gov, cancer.gov          |
+| Amazon S3                   |     553 | acf.gov, archives.gov, cancer.gov          |
+| Nginx                       |     548 | acf.gov, archives.gov, atf.gov             |
+| Azure Front Door            |     539 | cdc.gov, doe.gov, ed.gov                   |
+| Windows Server              |     495 | acf.gov, archives.gov, atf.gov             |
+| IIS:10.0                    |     488 | acf.gov, archives.gov, atf.gov             |
+| Google Tag Manager          |     437 | acf.gov, archives.gov, cancer.gov          |
+| jsDelivr                    |     389 | acf.gov, cancer.gov, cbp.gov               |
+| jQuery CDN                  |     366 | acf.gov, cancer.gov, cdc.gov               |
+| Bootstrap                   |     341 | acf.gov, archives.gov, cancer.gov          |
+| Akamai Bot Manager          |     337 | cms.gov, dot.gov, ed.gov                   |
+| Java                        |     321 | acf.gov, atf.gov, cancer.gov               |
+| Modernizr                   |     318 | acf.gov, cdc.gov, census.gov               |
+| Amazon ALB                  |     283 | acf.gov, archives.gov, cancer.gov          |
+| Drupal:11                   |     273 | acf.gov, archives.gov, cancer.gov          |
+| F5 BigIP                    |     248 | archives.gov, bls.gov, cancer.gov          |
+| USWDS                       |     242 | acf.gov, archives.gov, cancer.gov          |
+| Drupal:7                    |     234 | archives.gov, nih.gov, noaa.gov            |
+| jQuery Migrate              |     225 | dot.gov, energy.gov, irs.gov               |
+| jQuery:3.7.0                |     215 | cdc.gov, faa.gov, nist.gov                 |
+| jQuery UI:1.14.1            |     205 | ed.gov, faa.gov, uscourts.gov              |
+| Cloudflare Browser Insights |     202 | americabydesign.gov, census.gov, dhs.gov   |
+| cdnjs                       |     192 | cdc.gov, cms.gov, doe.gov                  |
+| Varnish                     |     185 | acf.gov, atf.gov, cdc.gov                  |
+| Envoy                       |     182 | acf.gov, cbp.gov, cdc.gov                  |
 | Font Awesome                |     177 | cancer.gov, census.gov, cms.gov            |
-| Envoy                       |     166 | acf.gov, cbp.gov, cdc.gov                  |
-| jQuery Migrate:3.4.1        |     154 | cancer.gov, cdc.gov, commerce.gov          |
-| Drupal:10                   |     148 | acf.gov, archives.gov, cancer.gov          |
-| Microsoft ASP.NET:4.0.30319 |     141 | acf.gov, cdc.gov, cms.gov                  |
-| Acquia Cloud Platform:next  |     139 | atf.gov, cancer.gov, cdc.gov               |
+| MySQL                       |     175 | archives.gov, cancer.gov, cdc.gov          |
 <!-- END:tech-table -->
 
 ---
