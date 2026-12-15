@@ -13,7 +13,7 @@ Tracking technology stacks, IP address ranges, and autonomous system numbers (AS
 | Lint | [![Lint](https://github.com/fartbagxp/gov-domains/actions/workflows/lint.yml/badge.svg)](https://github.com/fartbagxp/gov-domains/actions/workflows/lint.yml) |
 
 <!-- BEGIN:timestamp -->
-_Last updated: 2026-12-07 21:29 UTC_
+_Last updated: 2026-12-15 04:35 UTC_
 <!-- END:timestamp -->
 
 ---
@@ -909,46 +909,46 @@ Top technologies detected across actively scanned government domains via httpx f
 <!-- BEGIN:tech-table -->
 | Technology                  | Domains | Example Domains                            |
 | :---                        | ---:    | :---                                       |
-| HSTS                        |   10846 | acf.gov, americabydesign.gov, archives.gov |
-| Amazon Web Services         |    2991 | acf.gov, archives.gov, atf.gov             |
-| Amazon CloudFront           |    2013 | acf.gov, archives.gov, cancer.gov          |
-| HTTP/3                      |    1447 | acf.gov, americabydesign.gov, bls.gov      |
-| Apache HTTP Server          |    1286 | acf.gov, cancer.gov, cbp.gov               |
-| Cloudflare                  |    1212 | americabydesign.gov, atf.gov, bis.gov      |
-| jQuery                      |     821 | acf.gov, archives.gov, cancer.gov          |
-| PHP                         |     814 | acf.gov, archives.gov, cancer.gov          |
-| Azure                       |     717 | cdc.gov, cms.gov, dhs.gov                  |
-| Akamai                      |     686 | cbp.gov, cisa.gov, cms.gov                 |
-| Microsoft ASP.NET           |     686 | acf.gov, archives.gov, atf.gov             |
-| Cloudflare Bot Management   |     670 | atf.gov, bis.gov, bjs.gov                  |
-| Google Analytics            |     611 | acf.gov, archives.gov, cancer.gov          |
-| Amazon ELB                  |     578 | acf.gov, archives.gov, cancer.gov          |
-| Amazon S3                   |     553 | acf.gov, archives.gov, cancer.gov          |
-| Nginx                       |     548 | acf.gov, archives.gov, atf.gov             |
-| Azure Front Door            |     539 | cdc.gov, doe.gov, ed.gov                   |
-| Windows Server              |     495 | acf.gov, archives.gov, atf.gov             |
-| IIS:10.0                    |     488 | acf.gov, archives.gov, atf.gov             |
-| Google Tag Manager          |     437 | acf.gov, archives.gov, cancer.gov          |
-| jsDelivr                    |     389 | acf.gov, cancer.gov, cbp.gov               |
-| jQuery CDN                  |     366 | acf.gov, cancer.gov, cdc.gov               |
-| Bootstrap                   |     341 | acf.gov, archives.gov, cancer.gov          |
-| Akamai Bot Manager          |     337 | cms.gov, dot.gov, ed.gov                   |
-| Java                        |     321 | acf.gov, atf.gov, cancer.gov               |
-| Modernizr                   |     318 | acf.gov, cdc.gov, census.gov               |
-| Amazon ALB                  |     283 | acf.gov, archives.gov, cancer.gov          |
-| Drupal:11                   |     273 | acf.gov, archives.gov, cancer.gov          |
-| F5 BigIP                    |     248 | archives.gov, bls.gov, cancer.gov          |
-| USWDS                       |     242 | acf.gov, archives.gov, cancer.gov          |
-| Drupal:7                    |     234 | archives.gov, nih.gov, noaa.gov            |
-| jQuery Migrate              |     225 | dot.gov, energy.gov, irs.gov               |
-| jQuery:3.7.0                |     215 | cdc.gov, faa.gov, nist.gov                 |
-| jQuery UI:1.14.1            |     205 | ed.gov, faa.gov, uscourts.gov              |
-| Cloudflare Browser Insights |     202 | americabydesign.gov, census.gov, dhs.gov   |
-| cdnjs                       |     192 | cdc.gov, cms.gov, doe.gov                  |
-| Varnish                     |     185 | acf.gov, atf.gov, cdc.gov                  |
-| Envoy                       |     182 | acf.gov, cbp.gov, cdc.gov                  |
-| Font Awesome                |     177 | cancer.gov, census.gov, cms.gov            |
-| MySQL                       |     175 | archives.gov, cancer.gov, cdc.gov          |
+| HSTS                        |   10623 | acf.gov, americabydesign.gov, archives.gov |
+| Amazon Web Services         |    2984 | acf.gov, archives.gov, atf.gov             |
+| Amazon CloudFront           |    2015 | acf.gov, archives.gov, cancer.gov          |
+| HTTP/3                      |    1376 | acf.gov, americabydesign.gov, bls.gov      |
+| Cloudflare                  |    1130 | acf.gov, americabydesign.gov, atf.gov      |
+| Apache HTTP Server          |    1110 | acf.gov, cancer.gov, cbp.gov               |
+| PHP                         |     918 | acf.gov, archives.gov, cancer.gov          |
+| jQuery                      |     780 | acf.gov, archives.gov, cancer.gov          |
+| Azure                       |     690 | cdc.gov, cms.gov, dhs.gov                  |
+| Akamai                      |     673 | cbp.gov, cisa.gov, cms.gov                 |
+| Google Analytics            |     630 | acf.gov, archives.gov, cancer.gov          |
+| Amazon ELB                  |     605 | acf.gov, archives.gov, cancer.gov          |
+| Microsoft ASP.NET           |     603 | acf.gov, archives.gov, atf.gov             |
+| Cloudflare Bot Management   |     584 | acf.gov, atf.gov, bis.gov                  |
+| Amazon S3                   |     535 | acf.gov, archives.gov, cancer.gov          |
+| jsDelivr                    |     517 | acf.gov, cancer.gov, cbp.gov               |
+| Nginx                       |     511 | acf.gov, archives.gov, atf.gov             |
+| Azure Front Door            |     511 | cdc.gov, doe.gov, ed.gov                   |
+| jQuery CDN                  |     494 | acf.gov, cancer.gov, cdc.gov               |
+| Modernizr                   |     463 | acf.gov, cdc.gov, census.gov               |
+| Windows Server              |     434 | acf.gov, archives.gov, atf.gov             |
+| IIS:10.0                    |     429 | acf.gov, archives.gov, atf.gov             |
+| Google Tag Manager          |     422 | acf.gov, archives.gov, cancer.gov          |
+| Drupal:7                    |     386 | archives.gov, nih.gov, noaa.gov            |
+| jQuery Migrate              |     374 | dot.gov, energy.gov, irs.gov               |
+| jQuery:3.7.0                |     364 | cdc.gov, faa.gov, nist.gov                 |
+| Akamai Bot Manager          |     336 | cms.gov, dot.gov, ed.gov                   |
+| Drupal:11                   |     329 | acf.gov, archives.gov, cancer.gov          |
+| Bootstrap                   |     326 | acf.gov, archives.gov, cancer.gov          |
+| Java                        |     318 | acf.gov, atf.gov, cancer.gov               |
+| jQuery UI:1.14.1            |     301 | ed.gov, faa.gov, uscourts.gov              |
+| Amazon ALB                  |     287 | acf.gov, archives.gov, cancer.gov          |
+| F5 BigIP                    |     262 | archives.gov, bls.gov, cancer.gov          |
+| USWDS                       |     244 | acf.gov, archives.gov, cancer.gov          |
+| cdnjs                       |     214 | cdc.gov, cms.gov, doe.gov                  |
+| Varnish                     |     181 | acf.gov, atf.gov, cdc.gov                  |
+| Cloudflare Browser Insights |     167 | americabydesign.gov, census.gov, dhs.gov   |
+| Font Awesome                |     163 | cancer.gov, census.gov, cms.gov            |
+| Google Cloud                |     139 | cancer.gov, clinicaltrials.gov, cms.gov    |
+| jQuery:3.7.1                |     139 | cancer.gov, cdc.gov, cms.gov               |
 <!-- END:tech-table -->
 
 ---
