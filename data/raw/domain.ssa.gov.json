@@ -2,6 +2,17 @@
   {
     "issuer_ca_id": 185752,
     "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+    "common_name": "mailgate-z-ssc-001.ssa.gov",
+    "name_value": "mailgate-z-ssc-001.ssa.gov\nmailgate-z-ssc-001-v6.ssa.gov\nmailgate-z-ssc-002.ssa.gov\nmailgate-z-ssc-002-v6.ssa.gov\nmailgate-z-ssc-003.ssa.gov\nmailgate-z-ssc-003-v6.ssa.gov\nmailgate-z-ssc-004.ssa.gov\nmailgate-z-ssc-004-v6.ssa.gov",
+    "id": 30076252135,
+    "not_before": "2026-10-19T00:00:00",
+    "not_after": "2027-05-05T23:59:59",
+    "serial_number": "090ec9b7fcba0ae1755fd5f952ad3290",
+    "result_count": 9
+  },
+  {
+    "issuer_ca_id": 185752,
+    "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
     "common_name": "Exchsmtp.adint.ssa.gov",
     "name_value": "autodiscover.adint.ssa.gov\nautodiscover.netf.adint.ssa.gov\nE2K16.netf.adint.ssa.gov\nemail.netf.adint.ssa.gov\nExchange.adint.ssa.gov\nExchsmtp.adint.ssa.gov\nmrs1.adint.ssa.gov\nmrs1.netf.adint.ssa.gov\nmrs2.adint.ssa.gov\nmrs2.netf.adint.ssa.gov",
     "id": 29764962549,
@@ -75,6 +86,28 @@
     "not_after": "2027-03-20T23:59:59",
     "serial_number": "04d065d83e5886fdfe206392095a9f0f",
     "result_count": 6
+  },
+  {
+    "issuer_ca_id": 432476,
+    "issuer_name": "C=US, O=Let's Encrypt, CN=YR1",
+    "common_name": "oig.ssa.gov",
+    "name_value": "oig.ssa.gov",
+    "id": 30028359711,
+    "not_before": "2026-09-22T16:21:13",
+    "not_after": "2026-12-21T16:21:12",
+    "serial_number": "05af7d629e06c60af89f9b6e55f7b08913c5",
+    "result_count": 2
+  },
+  {
+    "issuer_ca_id": 432476,
+    "issuer_name": "C=US, O=Let's Encrypt, CN=YR1",
+    "common_name": "oig-files.ssa.gov",
+    "name_value": "oig-files.ssa.gov",
+    "id": 29888388078,
+    "not_before": "2026-09-21T15:21:14",
+    "not_after": "2026-12-20T15:21:13",
+    "serial_number": "06b24ef782870f51d74abcc01075e7251970",
+    "result_count": 2
   },
   {
     "issuer_ca_id": 185752,
@@ -169,17 +202,6 @@
     "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
     "common_name": "*.ssa.gov",
     "name_value": "*.ssa.gov",
-    "id": 29422882804,
-    "not_before": "2026-09-14T00:00:00",
-    "not_after": "2027-03-31T23:59:59",
-    "serial_number": "0ed4525e22e8f0ec14b516e161255a16",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 185752,
-    "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
-    "common_name": "*.ssa.gov",
-    "name_value": "*.ssa.gov",
     "id": 29422903035,
     "not_before": "2026-09-14T00:00:00",
     "not_after": "2027-03-31T23:59:59",
@@ -195,6 +217,17 @@
     "not_before": "2026-09-14T00:00:00",
     "not_after": "2027-03-31T23:59:59",
     "serial_number": "0cd6d9ea4fd3c8a99ac78844d7101a43",
+    "result_count": 2
+  },
+  {
+    "issuer_ca_id": 185752,
+    "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+    "common_name": "*.ssa.gov",
+    "name_value": "*.ssa.gov",
+    "id": 29422882804,
+    "not_before": "2026-09-14T00:00:00",
+    "not_after": "2027-03-31T23:59:59",
+    "serial_number": "0ed4525e22e8f0ec14b516e161255a16",
     "result_count": 2
   },
   {
@@ -354,17 +387,6 @@
   {
     "issuer_ca_id": 185752,
     "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
-    "common_name": "mtvsbcnc00.ssa.gov",
-    "name_value": "mtvsbcnc00.ssa.gov",
-    "id": 27262962388,
-    "not_before": "2026-06-17T00:00:00",
-    "not_after": "2026-12-08T23:59:59",
-    "serial_number": "0a56dbffa19c2f14f21b3e1c9a8443c2",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 185752,
-    "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
     "common_name": "ssavpn.ssa.gov",
     "name_value": "accelerate.ssa.gov\naccelerate-test.ssa.gov\nssavpn.ssa.gov",
     "id": 26994314698,
@@ -407,22 +429,11 @@
     "result_count": 3
   },
   {
-    "issuer_ca_id": 185752,
-    "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
-    "common_name": "tlsprd.sspf.ssa.gov",
-    "name_value": "sy56.sspf.ssa.gov\ntlsprd.ssa.gov\ntlsprd.sspf.ssa.gov",
-    "id": 26653111985,
-    "not_before": "2026-05-26T00:00:00",
-    "not_after": "2026-12-10T23:59:59",
-    "serial_number": "0f0637354bacb430343341a6781385c8",
-    "result_count": 4
-  },
-  {
     "issuer_ca_id": 176211,
     "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert EV RSA CA G2",
     "common_name": "apiauthete.ssa.gov",
     "name_value": "apiauthete.ssa.gov\nwww.apiauthete.ssa.gov",
-    "id": 28854744894,
+    "id": 24604380920,
     "not_before": "2026-02-23T00:00:00",
     "not_after": "2027-03-26T23:59:59",
     "serial_number": "0e13d9f362b2653779e2d7f77eda174f",
@@ -433,7 +444,7 @@
     "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert EV RSA CA G2",
     "common_name": "apiauthete.ssa.gov",
     "name_value": "apiauthete.ssa.gov\nwww.apiauthete.ssa.gov",
-    "id": 24604380920,
+    "id": 28854744894,
     "not_before": "2026-02-23T00:00:00",
     "not_after": "2027-03-26T23:59:59",
     "serial_number": "0e13d9f362b2653779e2d7f77eda174f",
@@ -488,7 +499,7 @@
     "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert EV RSA CA G2",
     "common_name": "pivauth.ssa.gov",
     "name_value": "pivauth.ssa.gov\nwww.pivauth.ssa.gov",
-    "id": 24604715444,
+    "id": 28855893280,
     "not_before": "2026-02-23T00:00:00",
     "not_after": "2027-03-26T23:59:59",
     "serial_number": "01a65d79754d06ec60d767ce07cd12d5",
@@ -499,7 +510,7 @@
     "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert EV RSA CA G2",
     "common_name": "pivauth.ssa.gov",
     "name_value": "pivauth.ssa.gov\nwww.pivauth.ssa.gov",
-    "id": 28855893280,
+    "id": 24604715444,
     "not_before": "2026-02-23T00:00:00",
     "not_after": "2027-03-26T23:59:59",
     "serial_number": "01a65d79754d06ec60d767ce07cd12d5",
@@ -603,28 +614,6 @@
     "not_after": "2027-01-07T23:59:59",
     "serial_number": "0c1d98ef4db42c3f349fb03bf22cc8f2",
     "result_count": 13
-  },
-  {
-    "issuer_ca_id": 185752,
-    "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
-    "common_name": "mtvsbcmd00.ssa.gov",
-    "name_value": "mtvsbcmd00.ssa.gov\nmtvsbcmd01.ssa.gov\nmtvsbcmd02.ssa.gov",
-    "id": 22980669090,
-    "not_before": "2025-12-08T00:00:00",
-    "not_after": "2026-12-07T23:59:59",
-    "serial_number": "02d0f2f616b248c2e2c8188547d15691",
-    "result_count": 4
-  },
-  {
-    "issuer_ca_id": 185752,
-    "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
-    "common_name": "mtvsbcnc00.ssa.gov",
-    "name_value": "mtvsbcnc00.ssa.gov\nmtvsbcnc01.ssa.gov\nmtvsbcnc02.ssa.gov",
-    "id": 22980756424,
-    "not_before": "2025-12-08T00:00:00",
-    "not_after": "2026-12-07T23:59:59",
-    "serial_number": "09a0df09666d7f2230f1a3df23657814",
-    "result_count": 4
   },
   {
     "issuer_ca_id": 185752,
