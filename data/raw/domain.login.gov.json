@@ -1,5 +1,16 @@
 [
   {
+    "issuer_ca_id": 247119,
+    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
+    "common_name": "public-reporting-data.dm.login.gov",
+    "name_value": "public-reporting-data.dm.login.gov",
+    "id": 29937423453,
+    "not_before": "2026-10-17T00:00:00",
+    "not_after": "2027-05-02T23:59:59",
+    "serial_number": "0dbd105a54440414ed865ee253399865",
+    "result_count": 2
+  },
+  {
     "issuer_ca_id": 246719,
     "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
     "common_name": "worker.prod.login.gov",
@@ -11,11 +22,33 @@
     "result_count": 2
   },
   {
+    "issuer_ca_id": 432477,
+    "issuer_name": "C=US, O=Let's Encrypt, CN=YR2",
+    "common_name": "partners.login.gov",
+    "name_value": "partners.login.gov",
+    "id": 30004276076,
+    "not_before": "2026-10-08T21:19:44",
+    "not_after": "2027-01-06T21:19:43",
+    "serial_number": "06e8b34898a32cd484fc26678ec1c5efd325",
+    "result_count": 2
+  },
+  {
+    "issuer_ca_id": 432477,
+    "issuer_name": "C=US, O=Let's Encrypt, CN=YR2",
+    "common_name": "partners.login.gov",
+    "name_value": "partners.login.gov",
+    "id": 30004339119,
+    "not_before": "2026-10-08T21:19:44",
+    "not_after": "2027-01-06T21:19:43",
+    "serial_number": "06e8b34898a32cd484fc26678ec1c5efd325",
+    "result_count": 2
+  },
+  {
     "issuer_ca_id": 247119,
     "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
     "common_name": "gitlab.gitstaging.gitlab.login.gov",
     "name_value": "gitlab.gitstaging.gitlab.login.gov",
-    "id": 29612695247,
+    "id": 29588469002,
     "not_before": "2026-09-28T00:00:00",
     "not_after": "2027-04-13T23:59:59",
     "serial_number": "01f77bde96eef268bbadef006089e701",
@@ -26,7 +59,7 @@
     "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
     "common_name": "gitlab.gitstaging.gitlab.login.gov",
     "name_value": "gitlab.gitstaging.gitlab.login.gov",
-    "id": 29588469002,
+    "id": 29612695247,
     "not_before": "2026-09-28T00:00:00",
     "not_after": "2027-04-13T23:59:59",
     "serial_number": "01f77bde96eef268bbadef006089e701",
@@ -246,7 +279,7 @@
     "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
     "common_name": "idp.staging.login.gov",
     "name_value": "idp.origin.staging.login.gov\nidp.staging.login.gov\nstaging.login.gov",
-    "id": 28946838821,
+    "id": 28944839729,
     "not_before": "2026-08-23T00:00:00",
     "not_after": "2027-03-08T23:59:59",
     "serial_number": "077249bb03d491b27fe1c3f9790fecd5",
@@ -257,55 +290,11 @@
     "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
     "common_name": "idp.staging.login.gov",
     "name_value": "idp.origin.staging.login.gov\nidp.staging.login.gov\nstaging.login.gov",
-    "id": 28944839729,
+    "id": 28946838821,
     "not_before": "2026-08-23T00:00:00",
     "not_after": "2027-03-08T23:59:59",
     "serial_number": "077249bb03d491b27fe1c3f9790fecd5",
     "result_count": 4
-  },
-  {
-    "issuer_ca_id": 246719,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
-    "common_name": "mta-sts.login.gov",
-    "name_value": "mta-sts.login.gov",
-    "id": 27037671750,
-    "not_before": "2026-06-10T00:00:00",
-    "not_after": "2026-12-24T23:59:59",
-    "serial_number": "0b20eda68e1fc83735008a4e36c66db2",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 246719,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
-    "common_name": "mta-sts.login.gov",
-    "name_value": "mta-sts.login.gov",
-    "id": 27220912388,
-    "not_before": "2026-06-10T00:00:00",
-    "not_after": "2026-12-24T23:59:59",
-    "serial_number": "0b20eda68e1fc83735008a4e36c66db2",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 246719,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
-    "common_name": "pages.production.gitlab.login.gov",
-    "name_value": "*.pages.production.gitlab.login.gov\npages.production.gitlab.login.gov",
-    "id": 27170969391,
-    "not_before": "2026-06-07T00:00:00",
-    "not_after": "2026-12-21T23:59:59",
-    "serial_number": "06dd27f52e20998e33d3c981912df8bf",
-    "result_count": 3
-  },
-  {
-    "issuer_ca_id": 246719,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
-    "common_name": "pages.production.gitlab.login.gov",
-    "name_value": "*.pages.production.gitlab.login.gov\npages.production.gitlab.login.gov",
-    "id": 26953470953,
-    "not_before": "2026-06-07T00:00:00",
-    "not_after": "2026-12-21T23:59:59",
-    "serial_number": "06dd27f52e20998e33d3c981912df8bf",
-    "result_count": 3
   },
   {
     "issuer_ca_id": 246719,
@@ -323,7 +312,7 @@
     "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
     "common_name": "portal.dm.login.gov",
     "name_value": "app.dm.login.gov\ndashboard.dm.login.gov\nportal.dm.login.gov\nsp.dm.login.gov",
-    "id": 24211683965,
+    "id": 24211120822,
     "not_before": "2026-02-05T00:00:00",
     "not_after": "2027-03-06T23:59:59",
     "serial_number": "0f3463cc7aae85c443ccda939a53d5bd",
@@ -334,10 +323,21 @@
     "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
     "common_name": "portal.dm.login.gov",
     "name_value": "app.dm.login.gov\ndashboard.dm.login.gov\nportal.dm.login.gov\nsp.dm.login.gov",
-    "id": 24211120822,
+    "id": 24211683965,
     "not_before": "2026-02-05T00:00:00",
     "not_after": "2027-03-06T23:59:59",
     "serial_number": "0f3463cc7aae85c443ccda939a53d5bd",
+    "result_count": 5
+  },
+  {
+    "issuer_ca_id": 247119,
+    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
+    "common_name": "portal.login.gov",
+    "name_value": "app.prod.login.gov\ndashboard.prod.login.gov\nportal.login.gov\nsp.prod.login.gov",
+    "id": 24206799685,
+    "not_before": "2026-02-05T00:00:00",
+    "not_after": "2027-03-06T23:59:59",
+    "serial_number": "0f0547b62e50e71141cbaec7fbf90b42",
     "result_count": 5
   },
   {
@@ -360,17 +360,6 @@
     "not_before": "2026-02-05T00:00:00",
     "not_after": "2027-03-06T23:59:59",
     "serial_number": "097f249a86ae1b44e5e28c01512bd486",
-    "result_count": 5
-  },
-  {
-    "issuer_ca_id": 247119,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
-    "common_name": "portal.login.gov",
-    "name_value": "app.prod.login.gov\ndashboard.prod.login.gov\nportal.login.gov\nsp.prod.login.gov",
-    "id": 24206799685,
-    "not_before": "2026-02-05T00:00:00",
-    "not_after": "2027-03-06T23:59:59",
-    "serial_number": "0f0547b62e50e71141cbaec7fbf90b42",
     "result_count": 5
   },
   {
@@ -455,10 +444,10 @@
     "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
     "common_name": "docv.login.gov",
     "name_value": "docv.login.gov",
-    "id": 23576053770,
+    "id": 23576125374,
     "not_before": "2026-01-06T00:00:00",
     "not_after": "2027-02-04T23:59:59",
-    "serial_number": "02b3c8fe1a2ff9336f450620ad3b9593",
+    "serial_number": "0f74111d67af487e129afc38a3dd1e2b",
     "result_count": 2
   },
   {
@@ -477,10 +466,10 @@
     "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
     "common_name": "docv.login.gov",
     "name_value": "docv.login.gov",
-    "id": 23576125374,
+    "id": 23576053770,
     "not_before": "2026-01-06T00:00:00",
     "not_after": "2027-02-04T23:59:59",
-    "serial_number": "0f74111d67af487e129afc38a3dd1e2b",
+    "serial_number": "02b3c8fe1a2ff9336f450620ad3b9593",
     "result_count": 2
   },
   {
@@ -493,27 +482,5 @@
     "not_after": "2026-12-31T23:59:59",
     "serial_number": "0522000b6ab47383cd132d3edb736037",
     "result_count": 3
-  },
-  {
-    "issuer_ca_id": 246719,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
-    "common_name": "sp.staging.login.gov",
-    "name_value": "app.staging.login.gov\ndashboard.staging.login.gov\nportal.staging.login.gov\nsp.staging.login.gov",
-    "id": 22729068379,
-    "not_before": "2025-11-25T00:00:00",
-    "not_after": "2026-12-24T23:59:59",
-    "serial_number": "0f0a91d428cd42d1d55e1ccc62d3f350",
-    "result_count": 5
-  },
-  {
-    "issuer_ca_id": 247119,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
-    "common_name": "sp.staging.login.gov",
-    "name_value": "app.staging.login.gov\ndashboard.staging.login.gov\nportal.staging.login.gov\nsp.staging.login.gov",
-    "id": 22729068587,
-    "not_before": "2025-11-25T00:00:00",
-    "not_after": "2026-12-24T23:59:59",
-    "serial_number": "0a42bd1b1427f4222216203301b416a6",
-    "result_count": 5
   }
 ]
