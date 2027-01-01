@@ -2,39 +2,6 @@
   {
     "issuer_ca_id": 247119,
     "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
-    "common_name": "app2-elb.test1.healthcare.gov",
-    "name_value": "app2-elb.test1.healthcare.gov",
-    "id": 29969981788,
-    "not_before": "2026-10-18T00:00:00",
-    "not_after": "2027-05-03T23:59:59",
-    "serial_number": "0bdc09ded20fe1a57c8ed8e4c7202e76",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 247119,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
-    "common_name": "app2-elb.test5.healthcare.gov",
-    "name_value": "app2-elb.test5.healthcare.gov",
-    "id": 29973693308,
-    "not_before": "2026-10-18T00:00:00",
-    "not_after": "2027-05-03T23:59:59",
-    "serial_number": "024c760da358ef03ee37cd1cbf6b152e",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 432476,
-    "issuer_name": "C=US, O=Let's Encrypt, CN=YR1",
-    "common_name": "monitor.healthcare.gov",
-    "name_value": "monitor.healthcare.gov",
-    "id": 29959479379,
-    "not_before": "2026-10-08T11:22:06",
-    "not_after": "2027-01-06T11:22:05",
-    "serial_number": "05cad37507ed69448e202cfc00518579f98e",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 247119,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
     "common_name": "sls-elb.dev.healthcare.gov",
     "name_value": "sls-elb.dev.healthcare.gov",
     "id": 29835626510,
@@ -63,17 +30,6 @@
     "not_before": "2026-10-06T00:00:00",
     "not_after": "2027-04-21T23:59:59",
     "serial_number": "051de1e538b331524f28a8eb68470f7d",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 246719,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
-    "common_name": "api.finder.test.healthcare.gov",
-    "name_value": "api.finder.test.healthcare.gov",
-    "id": 30005079173,
-    "not_before": "2026-10-05T00:00:00",
-    "not_after": "2027-04-20T23:59:59",
-    "serial_number": "0cd17cae04b2875116579f5cbc0ac563",
     "result_count": 2
   },
   {
@@ -1445,10 +1401,10 @@
     "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
     "common_name": "pc2-app.test2.healthcare.gov",
     "name_value": "pc2-app.test2.healthcare.gov",
-    "id": 28491676175,
+    "id": 28491677219,
     "not_before": "2026-08-03T00:00:00",
     "not_after": "2027-02-16T23:59:59",
-    "serial_number": "01266db30fabe0b4dfbac75ded6c5ac3",
+    "serial_number": "0b42b32d6037779278013def67783347",
     "result_count": 2
   },
   {
@@ -1456,10 +1412,10 @@
     "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
     "common_name": "pc2-app.test2.healthcare.gov",
     "name_value": "pc2-app.test2.healthcare.gov",
-    "id": 28491677219,
+    "id": 28491676175,
     "not_before": "2026-08-03T00:00:00",
     "not_after": "2027-02-16T23:59:59",
-    "serial_number": "0b42b32d6037779278013def67783347",
+    "serial_number": "01266db30fabe0b4dfbac75ded6c5ac3",
     "result_count": 2
   },
   {
@@ -2131,72 +2087,6 @@
     "not_before": "2026-06-25T00:00:00",
     "not_after": "2027-01-08T23:59:59",
     "serial_number": "08ee6e8ad8b2b6c288ba86f4de088182",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 247119,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
-    "common_name": "origin-en-app.prod.healthcare.gov",
-    "name_value": "origin-en-app.prod.healthcare.gov",
-    "id": 27234322994,
-    "not_before": "2026-06-16T00:00:00",
-    "not_after": "2026-12-30T23:59:59",
-    "serial_number": "0efb153dcef3f7ea93c39d6cf88ecaab",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 247119,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
-    "common_name": "origin-es-app.prod.healthcare.gov",
-    "name_value": "origin-es-app.prod.healthcare.gov",
-    "id": 27234325288,
-    "not_before": "2026-06-16T00:00:00",
-    "not_after": "2026-12-30T23:59:59",
-    "serial_number": "019f3fdd4973282af48aa40ed389a59f",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 246719,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
-    "common_name": "pc2-app.prod.healthcare.gov",
-    "name_value": "pc2-app.prod.healthcare.gov",
-    "id": 27234342227,
-    "not_before": "2026-06-16T00:00:00",
-    "not_after": "2026-12-30T23:59:59",
-    "serial_number": "0252637fe74b2e43cc4dbdce2bdd7a07",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 246719,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
-    "common_name": "sls-app.prod.healthcare.gov",
-    "name_value": "sls-app.prod.healthcare.gov",
-    "id": 27234344599,
-    "not_before": "2026-06-16T00:00:00",
-    "not_after": "2026-12-30T23:59:59",
-    "serial_number": "08ee822851e0d8bc40c8aa46774fd62a",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 246719,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
-    "common_name": "tealium-tags.medicare.gov",
-    "name_value": "tealium-tags.healthcare.gov",
-    "id": 27196904996,
-    "not_before": "2026-06-15T00:00:00",
-    "not_after": "2026-12-29T23:59:59",
-    "serial_number": "0a9919c70d68c83d97dfef9277780b26",
-    "result_count": 1
-  },
-  {
-    "issuer_ca_id": 246719,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
-    "common_name": "dev-elb.flh.healthcare.gov",
-    "name_value": "dev-elb.flh.healthcare.gov",
-    "id": 27169075717,
-    "not_before": "2026-06-14T00:00:00",
-    "not_after": "2026-12-28T23:59:59",
-    "serial_number": "0fa444df2a1b6aa29075d21f09db8868",
     "result_count": 2
   },
   {

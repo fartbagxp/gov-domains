@@ -1,27 +1,5 @@
 [
   {
-    "issuer_ca_id": 432477,
-    "issuer_name": "C=US, O=Let's Encrypt, CN=YR2",
-    "common_name": "test.medicare.gov",
-    "name_value": "dev1.medicare.gov\ndev2.medicare.gov\ndev.api.beta.medicare.gov\ndev.beta.medicare.gov\ndev.medicare.gov\nes.dev.beta.medicare.gov\nes.imp.beta.medicare.gov\nes.imp.medicare.gov\nes.test.beta.medicare.gov\nimp.beta.medicare.gov\nimp.edit.medicare.gov\nimpl.api.beta.medicare.gov\nimp.medicare.gov\noffcycle.edit.medicare.gov\noffcycle.medicare.gov\ntealium-collect.medicare.gov\ntealium-tags.medicare.gov\ntealium-visitor-service.medicare.gov\ntest.api.beta.medicare.gov\ntest.beta.medicare.gov\ntest.edit.medicare.gov\ntest.medicare.gov\ntestoffcycle.medicare.gov",
-    "id": 30074068272,
-    "not_before": "2026-10-12T18:48:24",
-    "not_after": "2027-01-10T18:48:23",
-    "serial_number": "06367708335a6d022910108d9ae2056bd88f",
-    "result_count": 24
-  },
-  {
-    "issuer_ca_id": 432476,
-    "issuer_name": "C=US, O=Let's Encrypt, CN=YR1",
-    "common_name": "test2.medicare.gov",
-    "name_value": "dev1.edit.medicare.gov\ndev2.edit.medicare.gov\ndev.api.medicare.gov\ndev.edit.medicare.gov\ndev.mapnet.medicare.gov\nes.dev1.medicare.gov\nes.test.medicare.gov\nfrontend.dev.medicare.gov\nfrontend.imp.medicare.gov\nfrontend.test.medicare.gov\nimp2.edit.medicare.gov\nimp2.medicare.gov\nimp3.edit.medicare.gov\nimp3.medicare.gov\nimp.api.medicare.gov\nimpl.mapnet.medicare.gov\ntest2.medicare.gov\ntest.api.medicare.gov\ntest.mapnet.medicare.gov",
-    "id": 29863568202,
-    "not_before": "2026-09-29T17:54:27",
-    "not_after": "2026-12-28T17:54:26",
-    "serial_number": "063b26c75b39bfab6b0bfa387cfa513f03a7",
-    "result_count": 20
-  },
-  {
     "issuer_ca_id": 62123,
     "issuer_name": "C=US, O=DigiCert Inc, OU=www.digicert.com, CN=GeoTrust TLS RSA CA G1",
     "common_name": "www.medicare.gov",
@@ -143,28 +121,6 @@
     "result_count": 3
   },
   {
-    "issuer_ca_id": 247117,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon ECDSA 256 M01",
-    "common_name": "dev.api.beta.medicare.gov",
-    "name_value": "dev.api.beta.medicare.gov",
-    "id": 27266471310,
-    "not_before": "2026-06-17T00:00:00",
-    "not_after": "2026-12-31T23:59:59",
-    "serial_number": "083663976700a5b1d72fa8cedc502dc5",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 246719,
-    "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
-    "common_name": "tealium-tags.medicare.gov",
-    "name_value": "tealium-tags.medicare.gov",
-    "id": 27196904996,
-    "not_before": "2026-06-15T00:00:00",
-    "not_after": "2026-12-29T23:59:59",
-    "serial_number": "0a9919c70d68c83d97dfef9277780b26",
-    "result_count": 2
-  },
-  {
     "issuer_ca_id": 246719,
     "issuer_name": "C=US, O=Amazon, CN=Amazon RSA 2048 M01",
     "common_name": "api.medicare.gov",
@@ -173,6 +129,17 @@
     "not_before": "2026-01-21T00:00:00",
     "not_after": "2027-02-18T23:59:59",
     "serial_number": "0c82f91a6f3e50d125c46d0298545f31",
+    "result_count": 2
+  },
+  {
+    "issuer_ca_id": 185752,
+    "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+    "common_name": "adobe-ep.medicare.gov",
+    "name_value": "adobe-ep.medicare.gov",
+    "id": 23458619449,
+    "not_before": "2025-12-30T00:00:00",
+    "not_after": "2027-01-30T23:59:59",
+    "serial_number": "0fe48e48f5e49c41394f7fc6b0758285",
     "result_count": 2
   },
   {
@@ -192,17 +159,6 @@
     "common_name": "adobe-ep.medicare.gov",
     "name_value": "adobe-ep.medicare.gov",
     "id": 23462835811,
-    "not_before": "2025-12-30T00:00:00",
-    "not_after": "2027-01-30T23:59:59",
-    "serial_number": "0fe48e48f5e49c41394f7fc6b0758285",
-    "result_count": 2
-  },
-  {
-    "issuer_ca_id": 185752,
-    "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
-    "common_name": "adobe-ep.medicare.gov",
-    "name_value": "adobe-ep.medicare.gov",
-    "id": 23458619449,
     "not_before": "2025-12-30T00:00:00",
     "not_after": "2027-01-30T23:59:59",
     "serial_number": "0fe48e48f5e49c41394f7fc6b0758285",
